@@ -1,0 +1,8 @@
+{
+  "name": "pigeon-online",
+  "version": "1.0.0",
+  "description": "لعبة الحمام أونلاين - خادم WebSocket بدون مكتبات",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
